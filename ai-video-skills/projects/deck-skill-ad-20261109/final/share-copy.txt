@@ -1,0 +1,28 @@
+/deck ad: post copy
+====================
+
+INSTAGRAM / TIKTOK (9:16)
+-------------------------
+Your AI made 9 slides. You can't edit one word.
+
+/deck is a free agent skill that turns your website, repo or docs into a real PowerPoint: text you can click and type in, charts with editable data, and speaker notes. It checks the deck in an office app before you see it.
+
+Free and open source: github.com/MBGrao/deck-skill
+
+#powerpoint #claudecode #aitools #presentations #opensource
+
+YOUTUBE SHORTS
+--------------
+Title: Your AI deck is just pictures. This one is real PowerPoint.
+Description: /deck turns any website, repo or doc into an editable .pptx with native charts and speaker notes. Free, MIT: github.com/MBGrao/deck-skill
+
+X / LINKEDIN (16:9)
+-------------------
+Use the X thread and LinkedIn post in ../deck-skill-demo-20261109/final/launch-posts.md, and attach deck-ad-16x9.mp4 instead of the demo.
+
+META / LINKEDIN AD
+------------------
+Primary text: Most AI slide tools give you pictures of slides. /deck builds a real PowerPoint from your website, repo or docs, with editable text, native charts and speaker notes. Free and open source.
+Headline: Editable PowerPoint from any website
+Description: Free · MIT · Claude Code & Codex
+CTA button: Learn more → https://github.com/MBGrao/deck-skill

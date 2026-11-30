@@ -1,0 +1,30 @@
+// Action times shared by the 16:9 and 9:16 cuts (and work/audio.py). Voice lines live in vo.json.
+export const T = {
+  hookClick: 2.2,
+  hookClick2: 2.7,
+  typeCmd: 4.3,
+  enter: 5.6,
+  steps: [5.9, 6.4, 6.9, 7.3],
+  tiles: 8.15,
+  gridZoom: 11.2,
+  dblChart: 12.8,
+  sheetOpen: 13.0,
+  cell: 13.75,
+  type4: [14.05, 14.18, 14.31],
+  enter2: 14.5,
+  sheetClose: 15.15,
+  dblTitle: 15.95,
+  typeWord: 16.75,
+  dblStat: 17.5,
+  stat4: 17.75,
+  qaIn: 18.8,
+  scan: [19.4, 20.5],
+  badge: 20.65,
+  chips: 22.35,
+  wordmark: 24.15,
+  box: 25.4,
+  typeInstall: 25.7,
+  free: 28.45,
+};
+export const CMD = '/deck make a launch deck from this repo';
+export const INSTALL = 'npx skills add MBGrao/deck-skill --skill deck';

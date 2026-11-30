@@ -1,0 +1,98 @@
+{
+ "reel": {
+  "lang": "de",
+  "lines": [
+   {
+    "k": "s1",
+    "role": "host",
+    "scene": "night",
+    "ro": "Es ist Mitternacht.",
+    "tts": "[softly] Es ist Mitternacht."
+   },
+   {
+    "k": "s2",
+    "role": "host",
+    "scene": "night",
+    "ro": "Und du schreibst immer noch jede DM einzeln.",
+    "tts": "[tired] Und du schreibst immer noch jede DM einzeln."
+   },
+   {
+    "k": "p1",
+    "role": "host",
+    "scene": "pain",
+    "ro": "Hundert Profile. Hundertmal dasselbe „Hey“.",
+    "tts": "Hundert Profile. Hundertmal dasselbe \"Hey\"."
+   },
+   {
+    "k": "p2",
+    "role": "host",
+    "scene": "pain",
+    "ro": "Und keiner antwortet.",
+    "tts": "[sighs] Und keiner antwortet."
+   },
+   {
+    "k": "t1",
+    "role": "host",
+    "scene": "turn",
+    "ro": "Was wäre, wenn jemand für dich jagt?",
+    "tts": "[whispers] Was wäre, wenn jemand für dich jagt?"
+   },
+   {
+    "k": "f1",
+    "role": "host",
+    "scene": "find",
+    "ro": "Sales Stream findet die Leute, die zu dir passen.",
+    "tts": "[confident] Sales Stream findet die Leute, die zu dir passen."
+   },
+   {
+    "k": "w1",
+    "role": "host",
+    "scene": "write",
+    "ro": "Liest ihre Bio, ihre Posts, ihre Fotos.",
+    "tts": "Liest ihre Bio, ihre Posts, ihre Fotos."
+   },
+   {
+    "k": "w2",
+    "role": "host",
+    "scene": "write",
+    "ro": "Und schreibt jeder Person eine erste Nachricht, die wirklich auf sie eingeht.",
+    "tts": "Und schreibt jeder Person eine erste Nachricht, die wirklich auf sie eingeht."
+   },
+   {
+    "k": "pc",
+    "role": "host",
+    "scene": "pace",
+    "ro": "In menschlichem Tempo. Mit Pausen. Nur tagsüber.",
+    "tts": "In menschlichem Tempo. Mit Pausen. Nur tagsüber."
+   },
+   {
+    "k": "ib",
+    "role": "host",
+    "scene": "inbox",
+    "ro": "Jede Antwort landet in einem Posteingang, wo die KI antwortet oder auf dich wartet.",
+    "tts": "Jede Antwort landet in einem Posteingang, wo die KI antwortet oder auf dich wartet."
+   },
+   {
+    "k": "sl",
+    "role": "host",
+    "scene": "sleep",
+    "ro": "Du schläfst. Der Stream läuft weiter.",
+    "tts": "[emotional] Du schläfst. Der Stream läuft weiter."
+   },
+   {
+    "k": "tg",
+    "role": "host",
+    "scene": "logo",
+    "ro": "Sales Stream. Jede erste Nachricht, für genau eine Person geschrieben.",
+    "tts": "[powerful] Sales Stream. Jede erste Nachricht, für genau eine Person geschrieben."
+   },
+   {
+    "k": "ct",
+    "role": "host",
+    "scene": "cta",
+    "ro": "Jetzt starten auf marketing-automation.online.",
+    "tts": "Jetzt starten, auf marketing-automation punkt online."
+   }
+  ]
+ }
+}

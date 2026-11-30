@@ -62,6 +62,7 @@ cd ../work && python3 mix.py en   # voice-first mix → mix.wav
 - [`ai-video-skills/`](ai-video-skills): the Remotion pipeline (`PIPELINE.md`, `SKILL.md`), the paid-API buying guide (`PAID-APIS.md`), brand configs, and scripts (`restore.sh`, `find_skill.py`, `enable_skill.sh`, `catalog_sync.py`). It also has `projects/`, where every showcase reel lives with its full sources.
 - [`ai-video-skills/CATALOG.md`](ai-video-skills/CATALOG.md): the whole [awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) catalog (419 repos, 1,509 skills) indexed by category and cost. The repos are **not** copied here. `restore.sh` clones them at pinned commits, so their authors' licences stay with their code.
 - [`skills/`](skills), [`docs/`](docs), [`examples/`](examples): /brag and /brag-slim, from the upstream project.
+- [`ai-video-skills/tools/sadtalker/`](ai-video-skills/tools/sadtalker): **open-source talking heads**. SadTalker (Tencent AI Lab, Apache 2.0) is patched to run on the Apple Silicon GPU: one photo plus a voice track gives a lip-synced, blinking, expressive face. Run `setup_mac.sh` once, then `talk.sh face.jpg voice.wav out.mp4`. See [`APPLE_SILICON.md`](ai-video-skills/tools/sadtalker/APPLE_SILICON.md).
 - Companion skill: [**deck-skill**](https://github.com/MBGrao/deck-skill), for making PowerPoint decks with Claude Code.
 
 ## Credits and licence

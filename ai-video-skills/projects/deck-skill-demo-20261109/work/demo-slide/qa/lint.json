@@ -1,0 +1,14 @@
+{
+  "fonts": [
+    {
+      "family": "Inter",
+      "loaded": true
+    },
+    {
+      "family": "Plus Jakarta Sans",
+      "loaded": true
+    }
+  ],
+  "lint": [],
+  "consoleErrors": []
+}

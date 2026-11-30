@@ -1,0 +1,84 @@
+{
+ "reel": {
+  "lang": "de",
+  "lines": [
+   {
+    "k": "h1",
+    "role": "host",
+    "scene": "h1",
+    "ro": "Okay, ehrliche Frage.",
+    "tts": "[casual] Okay, ehrliche Frage."
+   },
+   {
+    "k": "h2",
+    "role": "host",
+    "scene": "h2",
+    "ro": "Wie viele Instagram-DMs hast du diese Woche verschickt?",
+    "tts": "[curious] Wie viele Instagram-DMs hast du diese Woche verschickt?"
+   },
+   {
+    "k": "h3",
+    "role": "host",
+    "scene": "h3",
+    "ro": "Und wie viele haben geantwortet?",
+    "tts": "[smirks] Und wie viele haben geantwortet?"
+   },
+   {
+    "k": "p1",
+    "role": "host",
+    "scene": "p1",
+    "ro": "Siehst du. Das Problem ist nicht Instagram.",
+    "tts": "[knowing] Siehst du. Das Problem ist nicht Instagram."
+   },
+   {
+    "k": "p2",
+    "role": "host",
+    "scene": "p2",
+    "ro": "Das Problem ist „Hey“, hundertmal kopiert.",
+    "tts": "Das Problem ist \"Hey\", hundertmal kopiert."
+   },
+   {
+    "k": "i1",
+    "role": "host",
+    "scene": "i1",
+    "ro": "Ich bin Phillip von Outstanding Marketing, und genau dafür haben wir Sales Stream gebaut.",
+    "tts": "[warm] Ich bin Phillip von Outstanding Marketing, und genau dafür haben wir Sales Stream gebaut."
+   },
+   {
+    "k": "f1",
+    "role": "host",
+    "scene": "f1",
+    "ro": "Die KI liest Bio, Posts und Fotos und schreibt jeder Person eine erste Nachricht, die wirklich passt.",
+    "tts": "[excited] Die KI liest Bio, Posts und Fotos und schreibt jeder Person eine erste Nachricht, die wirklich passt."
+   },
+   {
+    "k": "f2",
+    "role": "host",
+    "scene": "f2",
+    "ro": "Gesendet in menschlichem Tempo. Mit Pausen, nur tagsüber.",
+    "tts": "Gesendet in menschlichem Tempo. Mit Pausen, nur tagsüber."
+   },
+   {
+    "k": "f3",
+    "role": "host",
+    "scene": "f3",
+    "ro": "Und jede Antwort landet bei dir in einem Posteingang.",
+    "tts": "Und jede Antwort landet bei dir in einem Posteingang."
+   },
+   {
+    "k": "c1",
+    "role": "host",
+    "scene": "c1",
+    "ro": "Kommentier einfach STREAM, und ich schick dir alle Infos.",
+    "tts": "[friendly] Kommentier einfach Stream, und ich schick dir alle Infos."
+   },
+   {
+    "k": "c2",
+    "role": "host",
+    "scene": "c2",
+    "ro": "Probier’s aus. Ehrlich.",
+    "tts": "[chuckles] Probier’s aus. Ehrlich."
+   }
+  ]
+ }
+}

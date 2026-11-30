@@ -1,0 +1,35 @@
+1
+00:00:00,120 --> 00:00:03,950
+Your AI made 9 slides. You can't edit one word.
+
+2
+00:00:04,150 --> 00:00:07,900
+/deck reads your real site, repo or docs.
+
+3
+00:00:08,100 --> 00:00:11,530
+9 slides. On brand. Speaker notes included.
+
+4
+00:00:12,850 --> 00:00:15,400
+Double-click the chart. Edit the data.
+
+5
+00:00:15,500 --> 00:00:18,050
+Click any text. Just type.
+
+6
+00:00:18,700 --> 00:00:21,890
+Checked in a real office app before you see it.
+
+7
+00:00:22,050 --> 00:00:24,440
+One prompt. Everything you ship.
+
+8
+00:00:24,400 --> 00:00:28,390
+Website, repo or doc in. Editable PowerPoint out.
+
+9
+00:00:28,450 --> 00:00:29,560
+Free on GitHub.

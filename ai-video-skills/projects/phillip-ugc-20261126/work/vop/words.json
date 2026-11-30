@@ -1,0 +1,601 @@
+{
+ "h1": {
+  "role": "host",
+  "scene": "h1",
+  "ro": "Okay, ehrliche Frage.",
+  "fit": "exact",
+  "end": 1.63,
+  "first": 0.336,
+  "words": [
+   {
+    "w": "Okay,",
+    "t0": 0.11,
+    "t1": 0.454
+   },
+   {
+    "w": "ehrliche",
+    "t0": 0.499,
+    "t1": 0.906
+   },
+   {
+    "w": "Frage.",
+    "t0": 1.011,
+    "t1": 1.63
+   }
+  ],
+  "span": [
+   0.11,
+   1.63
+  ]
+ },
+ "h2": {
+  "role": "host",
+  "scene": "h2",
+  "ro": "Wie viele Instagram-DMs hast du diese Woche verschickt?",
+  "fit": "exact",
+  "end": 3.31,
+  "first": 0.13,
+  "words": [
+   {
+    "w": "Wie",
+    "t0": 0.09,
+    "t1": 0.11
+   },
+   {
+    "w": "viele",
+    "t0": 0.145,
+    "t1": 0.323
+   },
+   {
+    "w": "Instagram-DMs",
+    "t0": 0.377,
+    "t1": 1.177
+   },
+   {
+    "w": "hast",
+    "t0": 1.198,
+    "t1": 1.283
+   },
+   {
+    "w": "du",
+    "t0": 1.319,
+    "t1": 1.39
+   },
+   {
+    "w": "diese",
+    "t0": 1.417,
+    "t1": 1.55
+   },
+   {
+    "w": "Woche",
+    "t0": 1.585,
+    "t1": 1.763
+   },
+   {
+    "w": "verschickt?",
+    "t0": 1.794,
+    "t1": 3.31
+   }
+  ],
+  "span": [
+   0.09,
+   3.31
+  ]
+ },
+ "h3": {
+  "role": "host",
+  "scene": "h3",
+  "ro": "Und wie viele haben geantwortet?",
+  "fit": "exact",
+  "end": 1.59,
+  "first": 0.14,
+  "words": [
+   {
+    "w": "Und",
+    "t0": 0.09,
+    "t1": 0.106
+   },
+   {
+    "w": "wie",
+    "t0": 0.138,
+    "t1": 0.235
+   },
+   {
+    "w": "viele",
+    "t0": 0.278,
+    "t1": 0.493
+   },
+   {
+    "w": "haben",
+    "t0": 0.525,
+    "t1": 0.687
+   },
+   {
+    "w": "geantwortet?",
+    "t0": 0.73,
+    "t1": 1.59
+   }
+  ],
+  "span": [
+   0.09,
+   1.59
+  ]
+ },
+ "p1": {
+  "role": "host",
+  "scene": "p1",
+  "ro": "Siehst du. Das Problem ist nicht Instagram.",
+  "fit": "exact",
+  "end": 3.19,
+  "first": 0.136,
+  "words": [
+   {
+    "w": "Siehst",
+    "t0": 0.08,
+    "t1": 0.267
+   },
+   {
+    "w": "du.",
+    "t0": 0.348,
+    "t1": 0.592
+   },
+   {
+    "w": "Das",
+    "t0": 0.774,
+    "t1": 1.322
+   },
+   {
+    "w": "Problem",
+    "t0": 1.373,
+    "t1": 1.728
+   },
+   {
+    "w": "ist",
+    "t0": 1.81,
+    "t1": 2.053
+   },
+   {
+    "w": "nicht",
+    "t0": 2.094,
+    "t1": 2.297
+   },
+   {
+    "w": "Instagram.",
+    "t0": 2.37,
+    "t1": 3.19
+   }
+  ],
+  "span": [
+   0.08,
+   3.19
+  ]
+ },
+ "p2": {
+  "role": "host",
+  "scene": "p2",
+  "ro": "Das Problem ist „Hey“, hundertmal kopiert.",
+  "fit": "exact",
+  "end": 3.43,
+  "first": 0,
+  "words": [
+   {
+    "w": "Das",
+    "t0": 0.14,
+    "t1": 0.29
+   },
+   {
+    "w": "Problem",
+    "t0": 0.355,
+    "t1": 0.813
+   },
+   {
+    "w": "ist",
+    "t0": 0.869,
+    "t1": 1.037
+   },
+   {
+    "w": "„Hey“,",
+    "t0": 1.262,
+    "t1": 1.86
+   },
+   {
+    "w": "hundertmal",
+    "t0": 2.121,
+    "t1": 2.757
+   },
+   {
+    "w": "kopiert.",
+    "t0": 2.832,
+    "t1": 3.43
+   }
+  ],
+  "span": [
+   0.14,
+   3.43
+  ]
+ },
+ "i1": {
+  "role": "host",
+  "scene": "i1",
+  "ro": "Ich bin Phillip von Outstanding Marketing, und genau dafür haben wir Sales Stream gebaut.",
+  "fit": "exact",
+  "end": 4.6,
+  "first": 0.13,
+  "words": [
+   {
+    "w": "Ich",
+    "t0": 0.11,
+    "t1": 0.14
+   },
+   {
+    "w": "bin",
+    "t0": 0.18,
+    "t1": 0.299
+   },
+   {
+    "w": "Phillip",
+    "t0": 0.349,
+    "t1": 0.697
+   },
+   {
+    "w": "von",
+    "t0": 0.737,
+    "t1": 0.857
+   },
+   {
+    "w": "Outstanding",
+    "t0": 0.909,
+    "t1": 1.494
+   },
+   {
+    "w": "Marketing,",
+    "t0": 1.542,
+    "t1": 2.051
+   },
+   {
+    "w": "und",
+    "t0": 2.091,
+    "t1": 2.211
+   },
+   {
+    "w": "genau",
+    "t0": 2.277,
+    "t1": 2.609
+   },
+   {
+    "w": "dafür",
+    "t0": 2.689,
+    "t1": 3.087
+   },
+   {
+    "w": "haben",
+    "t0": 3.127,
+    "t1": 3.326
+   },
+   {
+    "w": "wir",
+    "t0": 3.385,
+    "t1": 3.565
+   },
+   {
+    "w": "Sales",
+    "t0": 3.617,
+    "t1": 3.883
+   },
+   {
+    "w": "Stream",
+    "t0": 3.917,
+    "t1": 4.122
+   },
+   {
+    "w": "gebaut.",
+    "t0": 4.162,
+    "t1": 4.6
+   }
+  ],
+  "span": [
+   0.11,
+   4.6
+  ]
+ },
+ "f1": {
+  "role": "host",
+  "scene": "f1",
+  "ro": "Die KI liest Bio, Posts und Fotos und schreibt jeder Person eine erste Nachricht, die wirklich passt.",
+  "fit": "exact",
+  "end": 6.51,
+  "first": 0.068,
+  "words": [
+   {
+    "w": "Die",
+    "t0": 0.08,
+    "t1": 0.092
+   },
+   {
+    "w": "KI",
+    "t0": 0.208,
+    "t1": 0.401
+   },
+   {
+    "w": "liest",
+    "t0": 0.452,
+    "t1": 0.71
+   },
+   {
+    "w": "Bio,",
+    "t0": 0.826,
+    "t1": 1.561
+   },
+   {
+    "w": "Posts",
+    "t0": 1.626,
+    "t1": 1.948
+   },
+   {
+    "w": "und",
+    "t0": 1.986,
+    "t1": 2.102
+   },
+   {
+    "w": "Fotos",
+    "t0": 2.206,
+    "t1": 2.721
+   },
+   {
+    "w": "und",
+    "t0": 2.779,
+    "t1": 2.953
+   },
+   {
+    "w": "schreibt",
+    "t0": 2.991,
+    "t1": 3.339
+   },
+   {
+    "w": "jeder",
+    "t0": 3.391,
+    "t1": 3.649
+   },
+   {
+    "w": "Person",
+    "t0": 3.704,
+    "t1": 4.035
+   },
+   {
+    "w": "eine",
+    "t0": 4.097,
+    "t1": 4.345
+   },
+   {
+    "w": "erste",
+    "t0": 4.41,
+    "t1": 4.731
+   },
+   {
+    "w": "Nachricht,",
+    "t0": 4.786,
+    "t1": 5.35
+   },
+   {
+    "w": "die",
+    "t0": 5.369,
+    "t1": 5.427
+   },
+   {
+    "w": "wirklich",
+    "t0": 5.496,
+    "t1": 6.046
+   },
+   {
+    "w": "passt.",
+    "t0": 6.085,
+    "t1": 6.51
+   }
+  ],
+  "span": [
+   0.08,
+   6.51
+  ]
+ },
+ "f2": {
+  "role": "host",
+  "scene": "f2",
+  "ro": "Gesendet in menschlichem Tempo. Mit Pausen, nur tagsüber.",
+  "fit": "exact",
+  "end": 4.63,
+  "first": 0,
+  "words": [
+   {
+    "w": "Gesendet",
+    "t0": 0.11,
+    "t1": 0.578
+   },
+   {
+    "w": "in",
+    "t0": 0.604,
+    "t1": 0.656
+   },
+   {
+    "w": "menschlichem",
+    "t0": 0.702,
+    "t1": 1.201
+   },
+   {
+    "w": "Tempo.",
+    "t0": 1.279,
+    "t1": 1.824
+   },
+   {
+    "w": "Mit",
+    "t0": 2.019,
+    "t1": 2.604
+   },
+   {
+    "w": "Pausen,",
+    "t0": 2.682,
+    "t1": 3.695
+   },
+   {
+    "w": "nur",
+    "t0": 3.753,
+    "t1": 3.929
+   },
+   {
+    "w": "tagsüber.",
+    "t0": 4.007,
+    "t1": 4.63
+   }
+  ],
+  "span": [
+   0.11,
+   4.63
+  ]
+ },
+ "f3": {
+  "role": "host",
+  "scene": "f3",
+  "ro": "Und jede Antwort landet bei dir in einem Posteingang.",
+  "fit": "exact",
+  "end": 3.36,
+  "first": 0,
+  "words": [
+   {
+    "w": "Und",
+    "t0": 0.13,
+    "t1": 0.28
+   },
+   {
+    "w": "jede",
+    "t0": 0.355,
+    "t1": 0.656
+   },
+   {
+    "w": "Antwort",
+    "t0": 0.722,
+    "t1": 1.182
+   },
+   {
+    "w": "landet",
+    "t0": 1.242,
+    "t1": 1.557
+   },
+   {
+    "w": "bei",
+    "t0": 1.595,
+    "t1": 1.707
+   },
+   {
+    "w": "dir",
+    "t0": 1.801,
+    "t1": 2.083
+   },
+   {
+    "w": "in",
+    "t0": 2.158,
+    "t1": 2.308
+   },
+   {
+    "w": "einem",
+    "t0": 2.334,
+    "t1": 2.459
+   },
+   {
+    "w": "Posteingang.",
+    "t0": 2.534,
+    "t1": 3.36
+   }
+  ],
+  "span": [
+   0.13,
+   3.36
+  ]
+ },
+ "c1": {
+  "role": "host",
+  "scene": "c1",
+  "ro": "Kommentier einfach STREAM, und ich schick dir alle Infos.",
+  "fit": "exact",
+  "end": 2.67,
+  "first": 0.25,
+  "words": [
+   {
+    "w": "Kommentier",
+    "t0": 0.03,
+    "t1": 0.185
+   },
+   {
+    "w": "einfach",
+    "t0": 0.227,
+    "t1": 0.517
+   },
+   {
+    "w": "STREAM,",
+    "t0": 0.576,
+    "t1": 1.179
+   },
+   {
+    "w": "und",
+    "t0": 1.221,
+    "t1": 1.345
+   },
+   {
+    "w": "ich",
+    "t0": 1.386,
+    "t1": 1.51
+   },
+   {
+    "w": "schick",
+    "t0": 1.531,
+    "t1": 1.676
+   },
+   {
+    "w": "dir",
+    "t0": 1.718,
+    "t1": 1.842
+   },
+   {
+    "w": "alle",
+    "t0": 1.875,
+    "t1": 2.007
+   },
+   {
+    "w": "Infos.",
+    "t0": 2.09,
+    "t1": 2.67
+   }
+  ],
+  "span": [
+   0.03,
+   2.67
+  ]
+ },
+ "c2": {
+  "role": "host",
+  "scene": "c2",
+  "ro": "Probier’s aus. Ehrlich.",
+  "fit": "exact",
+  "end": 2.87,
+  "first": 0.72,
+  "words": [
+   {
+    "w": "Probier’s",
+    "t0": 0.09,
+    "t1": 1.223
+   },
+   {
+    "w": "aus.",
+    "t0": 1.351,
+    "t1": 1.84
+   },
+   {
+    "w": "Ehrlich.",
+    "t0": 2.098,
+    "t1": 2.87
+   }
+  ],
+  "span": [
+   0.09,
+   2.87
+  ]
+ }
+}

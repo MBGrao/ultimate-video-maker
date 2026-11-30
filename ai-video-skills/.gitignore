@@ -45,3 +45,9 @@ projects/**/work/stills/
 .DS_Store
 **/.DS_Store
 catalog/sync*.log
+
+# ---- SadTalker (code is in git; weights, venv and renders are not) ----
+tools/sadtalker/.venv/
+tools/sadtalker/checkpoints/
+tools/sadtalker/gfpgan/
+tools/sadtalker/results/

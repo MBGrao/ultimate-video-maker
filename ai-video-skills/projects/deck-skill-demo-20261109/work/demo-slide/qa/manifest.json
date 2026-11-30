@@ -1,0 +1,116 @@
+{
+  "deck": "/Users/mbgrao/Desktop/brag/ai-video-skills/projects/deck-skill-demo-20261109/work/demo-slide/deck.html",
+  "slides": [
+    {
+      "index": 1,
+      "title": "Revenue tripled since 2023",
+      "notes": "Example slide for the demo video.",
+      "texts": [
+        {
+          "id": "d1",
+          "text": "GROWTH",
+          "lines": 1,
+          "wrap": false,
+          "rect": {
+            "x": 80,
+            "y": 63,
+            "w": 1120,
+            "h": 19
+          },
+          "fontPt": 11.25
+        },
+        {
+          "id": "d2",
+          "text": "Revenue tripled since 2023",
+          "lines": 1,
+          "wrap": false,
+          "rect": {
+            "x": 80,
+            "y": 92,
+            "w": 1120,
+            "h": 56
+          },
+          "fontPt": 33
+        },
+        {
+          "id": "d3",
+          "text": "3×",
+          "lines": 1,
+          "wrap": false,
+          "rect": {
+            "x": 845.328125,
+            "y": 300.375,
+            "w": 354.65625,
+            "h": 121
+          },
+          "fontPt": 72
+        },
+        {
+          "id": "d4",
+          "text": "since 2023",
+          "lines": 1,
+          "wrap": false,
+          "rect": {
+            "x": 845.328125,
+            "y": 425.375,
+            "w": 354.65625,
+            "h": 26
+          },
+          "fontPt": 15
+        },
+        {
+          "id": "d5",
+          "text": "Example data for this demo.",
+          "lines": 1,
+          "wrap": false,
+          "rect": {
+            "x": 845.328125,
+            "y": 466.825,
+            "w": 354.65625,
+            "h": 26.64375000000001
+          },
+          "fontPt": 13.5
+        },
+        {
+          "id": "d6",
+          "text": "Source: example data.",
+          "lines": 1,
+          "wrap": false,
+          "rect": {
+            "x": 80,
+            "y": 637.678125,
+            "w": 1120,
+            "h": 18.321874999999977
+          },
+          "fontPt": 9.75
+        },
+        {
+          "id": "d7",
+          "text": "/deck",
+          "lines": 1,
+          "wrap": false,
+          "rect": {
+            "x": 80,
+            "y": 679,
+            "w": 36.796875,
+            "h": 16
+          },
+          "fontPt": 9.75
+        },
+        {
+          "id": "d8",
+          "text": "4",
+          "lines": 1,
+          "wrap": false,
+          "rect": {
+            "x": 1191.59375,
+            "y": 679,
+            "w": 10.40625,
+            "h": 16
+          },
+          "fontPt": 9.75
+        }
+      ]
+    }
+  ]
+}

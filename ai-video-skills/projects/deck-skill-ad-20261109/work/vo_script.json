@@ -1,0 +1,61 @@
+{
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "voiceName": "Liam",
+ "model": "eleven_v3",
+ "lines": [
+  {
+   "k": "hook",
+   "at": 0.12,
+   "say": "Your AI made nine slides. You can't edit one word.",
+   "show": "Your AI made 9 slides. You can't edit one word."
+  },
+  {
+   "k": "term",
+   "at": 4.15,
+   "say": "Slash deck reads your real site, repo, or docs.",
+   "show": "/deck reads your real site, repo or docs."
+  },
+  {
+   "k": "grid",
+   "at": 8.1,
+   "say": "Nine slides. On brand. Speaker notes included.",
+   "show": "9 slides. On brand. Speaker notes included."
+  },
+  {
+   "k": "edit1",
+   "at": 12.85,
+   "say": "Double-click the chart. Edit the data.",
+   "show": "Double-click the chart. Edit the data."
+  },
+  {
+   "k": "edit2",
+   "at": 15.5,
+   "say": "Click any text. Just type.",
+   "show": "Click any text. Just type."
+  },
+  {
+   "k": "qa",
+   "at": 18.7,
+   "say": "Checked in a real office app before you see it.",
+   "show": "Checked in a real office app before you see it."
+  },
+  {
+   "k": "out",
+   "at": 22.05,
+   "say": "One prompt. Everything you ship.",
+   "show": "One prompt. Everything you ship."
+  },
+  {
+   "k": "cta",
+   "at": 24.4,
+   "say": "Website, repo, or doc in. Editable PowerPoint out.",
+   "show": "Website, repo or doc in. Editable PowerPoint out."
+  },
+  {
+   "k": "free",
+   "at": 28.45,
+   "say": "Free on GitHub.",
+   "show": "Free on GitHub."
+  }
+ ]
+}

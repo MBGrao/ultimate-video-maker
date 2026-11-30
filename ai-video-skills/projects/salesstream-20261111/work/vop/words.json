@@ -1,0 +1,659 @@
+{
+ "s1": {
+  "role": "host",
+  "scene": "night",
+  "ro": "Es ist Mitternacht.",
+  "fit": "exact",
+  "end": 1.31,
+  "first": 0.208,
+  "words": [
+   {
+    "w": "Es",
+    "t0": 0.14,
+    "t1": 0.173
+   },
+   {
+    "w": "ist",
+    "t0": 0.233,
+    "t1": 0.416
+   },
+   {
+    "w": "Mitternacht.",
+    "t0": 0.497,
+    "t1": 1.31
+   }
+  ],
+  "span": [
+   0.14,
+   1.31
+  ]
+ },
+ "s2": {
+  "role": "host",
+  "scene": "night",
+  "ro": "Und du schreibst immer noch jede DM einzeln.",
+  "fit": "exact",
+  "end": 2.96,
+  "first": 0.13,
+  "words": [
+   {
+    "w": "Und",
+    "t0": 0.09,
+    "t1": 0.119
+   },
+   {
+    "w": "du",
+    "t0": 0.17,
+    "t1": 0.272
+   },
+   {
+    "w": "schreibst",
+    "t0": 0.311,
+    "t1": 0.733
+   },
+   {
+    "w": "immer",
+    "t0": 0.784,
+    "t1": 1.04
+   },
+   {
+    "w": "noch",
+    "t0": 1.086,
+    "t1": 1.271
+   },
+   {
+    "w": "jede",
+    "t0": 1.347,
+    "t1": 1.655
+   },
+   {
+    "w": "DM",
+    "t0": 1.808,
+    "t1": 2.115
+   },
+   {
+    "w": "einzeln.",
+    "t0": 2.207,
+    "t1": 2.96
+   }
+  ],
+  "span": [
+   0.09,
+   2.96
+  ]
+ },
+ "p1": {
+  "role": "host",
+  "scene": "pain",
+  "ro": "Hundert Profile. Hundertmal dasselbe „Hey“.",
+  "fit": "exact",
+  "end": 3.99,
+  "first": 0,
+  "words": [
+   {
+    "w": "Hundert",
+    "t0": 0.08,
+    "t1": 0.449
+   },
+   {
+    "w": "Profile.",
+    "t0": 0.532,
+    "t1": 1.629
+   },
+   {
+    "w": "Hundertmal",
+    "t0": 1.733,
+    "t1": 2.662
+   },
+   {
+    "w": "dasselbe",
+    "t0": 2.736,
+    "t1": 3.326
+   },
+   {
+    "w": "„Hey“.",
+    "t0": 3.474,
+    "t1": 3.99
+   }
+  ],
+  "span": [
+   0.08,
+   3.99
+  ]
+ },
+ "p2": {
+  "role": "host",
+  "scene": "pain",
+  "ro": "Und keiner antwortet.",
+  "fit": "exact",
+  "end": 1.92,
+  "first": 0.68,
+  "words": [
+   {
+    "w": "Und",
+    "t0": 0.1,
+    "t1": 0.265
+   },
+   {
+    "w": "keiner",
+    "t0": 0.376,
+    "t1": 0.927
+   },
+   {
+    "w": "antwortet.",
+    "t0": 1.01,
+    "t1": 1.92
+   }
+  ],
+  "span": [
+   0.1,
+   1.92
+  ]
+ },
+ "t1": {
+  "role": "host",
+  "scene": "turn",
+  "ro": "Was wäre, wenn jemand für dich jagt?",
+  "fit": "exact",
+  "end": 3.42,
+  "first": 0.34,
+  "words": [
+   {
+    "w": "Was",
+    "t0": 0.17,
+    "t1": 0.23
+   },
+   {
+    "w": "wäre,",
+    "t0": 0.326,
+    "t1": 1.107
+   },
+   {
+    "w": "wenn",
+    "t0": 1.155,
+    "t1": 1.346
+   },
+   {
+    "w": "jemand",
+    "t0": 1.426,
+    "t1": 1.905
+   },
+   {
+    "w": "für",
+    "t0": 1.984,
+    "t1": 2.224
+   },
+   {
+    "w": "dich",
+    "t0": 2.303,
+    "t1": 2.622
+   },
+   {
+    "w": "jagt?",
+    "t0": 2.762,
+    "t1": 3.42
+   }
+  ],
+  "span": [
+   0.17,
+   3.42
+  ]
+ },
+ "f1": {
+  "role": "host",
+  "scene": "find",
+  "ro": "Sales Stream findet die Leute, die zu dir passen.",
+  "fit": "exact",
+  "end": 2.72,
+  "first": 0.4,
+  "words": [
+   {
+    "w": "Sales",
+    "t0": 0.08,
+    "t1": 0.16
+   },
+   {
+    "w": "Stream",
+    "t0": 0.217,
+    "t1": 0.56
+   },
+   {
+    "w": "findet",
+    "t0": 0.629,
+    "t1": 1.04
+   },
+   {
+    "w": "die",
+    "t0": 1.08,
+    "t1": 1.2
+   },
+   {
+    "w": "Leute,",
+    "t0": 1.253,
+    "t1": 1.76
+   },
+   {
+    "w": "die",
+    "t0": 1.78,
+    "t1": 1.84
+   },
+   {
+    "w": "zu",
+    "t0": 1.893,
+    "t1": 2.0
+   },
+   {
+    "w": "dir",
+    "t0": 2.06,
+    "t1": 2.24
+   },
+   {
+    "w": "passen.",
+    "t0": 2.288,
+    "t1": 2.72
+   }
+  ],
+  "span": [
+   0.08,
+   2.72
+  ]
+ },
+ "w1": {
+  "role": "host",
+  "scene": "write",
+  "ro": "Liest ihre Bio, ihre Posts, ihre Fotos.",
+  "fit": "exact",
+  "end": 2.92,
+  "first": 0,
+  "words": [
+   {
+    "w": "Liest",
+    "t0": 0.02,
+    "t1": 0.303
+   },
+   {
+    "w": "ihre",
+    "t0": 0.345,
+    "t1": 0.515
+   },
+   {
+    "w": "Bio,",
+    "t0": 0.621,
+    "t1": 1.152
+   },
+   {
+    "w": "ihre",
+    "t0": 1.18,
+    "t1": 1.293
+   },
+   {
+    "w": "Posts,",
+    "t0": 1.388,
+    "t1": 2.071
+   },
+   {
+    "w": "ihre",
+    "t0": 2.114,
+    "t1": 2.283
+   },
+   {
+    "w": "Fotos.",
+    "t0": 2.366,
+    "t1": 2.92
+   }
+  ],
+  "span": [
+   0.02,
+   2.92
+  ]
+ },
+ "w2": {
+  "role": "host",
+  "scene": "write",
+  "ro": "Und schreibt jeder Person eine erste Nachricht, die wirklich auf sie eingeht.",
+  "fit": "exact",
+  "end": 3.85,
+  "first": 0,
+  "words": [
+   {
+    "w": "Und",
+    "t0": 0.04,
+    "t1": 0.111
+   },
+   {
+    "w": "schreibt",
+    "t0": 0.146,
+    "t1": 0.463
+   },
+   {
+    "w": "jeder",
+    "t0": 0.499,
+    "t1": 0.675
+   },
+   {
+    "w": "Person",
+    "t0": 0.725,
+    "t1": 1.028
+   },
+   {
+    "w": "eine",
+    "t0": 1.084,
+    "t1": 1.31
+   },
+   {
+    "w": "erste",
+    "t0": 1.369,
+    "t1": 1.663
+   },
+   {
+    "w": "Nachricht,",
+    "t0": 1.712,
+    "t1": 2.298
+   },
+   {
+    "w": "die",
+    "t0": 2.315,
+    "t1": 2.368
+   },
+   {
+    "w": "wirklich",
+    "t0": 2.431,
+    "t1": 2.933
+   },
+   {
+    "w": "auf",
+    "t0": 2.986,
+    "t1": 3.144
+   },
+   {
+    "w": "sie",
+    "t0": 3.18,
+    "t1": 3.286
+   },
+   {
+    "w": "eingeht.",
+    "t0": 3.356,
+    "t1": 3.85
+   }
+  ],
+  "span": [
+   0.04,
+   3.85
+  ]
+ },
+ "pc": {
+  "role": "host",
+  "scene": "pace",
+  "ro": "In menschlichem Tempo. Mit Pausen. Nur tagsüber.",
+  "fit": "exact",
+  "end": 3.41,
+  "first": 0,
+  "words": [
+   {
+    "w": "In",
+    "t0": 0.04,
+    "t1": 0.11
+   },
+   {
+    "w": "menschlichem",
+    "t0": 0.166,
+    "t1": 0.672
+   },
+   {
+    "w": "Tempo.",
+    "t0": 0.742,
+    "t1": 1.163
+   },
+   {
+    "w": "Mit",
+    "t0": 1.269,
+    "t1": 1.585
+   },
+   {
+    "w": "Pausen.",
+    "t0": 1.655,
+    "t1": 2.427
+   },
+   {
+    "w": "Nur",
+    "t0": 2.497,
+    "t1": 2.708
+   },
+   {
+    "w": "tagsüber.",
+    "t0": 2.792,
+    "t1": 3.41
+   }
+  ],
+  "span": [
+   0.04,
+   3.41
+  ]
+ },
+ "ib": {
+  "role": "host",
+  "scene": "inbox",
+  "ro": "Jede Antwort landet in einem Posteingang, wo die KI antwortet oder auf dich wartet.",
+  "fit": "exact",
+  "end": 5.21,
+  "first": 0,
+  "words": [
+   {
+    "w": "Jede",
+    "t0": 0.02,
+    "t1": 0.304
+   },
+   {
+    "w": "Antwort",
+    "t0": 0.358,
+    "t1": 0.731
+   },
+   {
+    "w": "landet",
+    "t0": 0.788,
+    "t1": 1.086
+   },
+   {
+    "w": "in",
+    "t0": 1.134,
+    "t1": 1.229
+   },
+   {
+    "w": "einem",
+    "t0": 1.253,
+    "t1": 1.371
+   },
+   {
+    "w": "Posteingang,",
+    "t0": 1.456,
+    "t1": 2.437
+   },
+   {
+    "w": "wo",
+    "t0": 2.461,
+    "t1": 2.508
+   },
+   {
+    "w": "die",
+    "t0": 2.544,
+    "t1": 2.651
+   },
+   {
+    "w": "KI",
+    "t0": 2.828,
+    "t1": 3.148
+   },
+   {
+    "w": "antwortet",
+    "t0": 3.237,
+    "t1": 3.859
+   },
+   {
+    "w": "oder",
+    "t0": 3.959,
+    "t1": 4.357
+   },
+   {
+    "w": "auf",
+    "t0": 4.428,
+    "t1": 4.641
+   },
+   {
+    "w": "dich",
+    "t0": 4.67,
+    "t1": 4.783
+   },
+   {
+    "w": "wartet.",
+    "t0": 4.826,
+    "t1": 5.21
+   }
+  ],
+  "span": [
+   0.02,
+   5.21
+  ]
+ },
+ "sl": {
+  "role": "host",
+  "scene": "sleep",
+  "ro": "Du schläfst. Der Stream läuft weiter.",
+  "fit": "exact",
+  "end": 2.97,
+  "first": 0.142,
+  "words": [
+   {
+    "w": "Du",
+    "t0": 0.16,
+    "t1": 0.177
+   },
+   {
+    "w": "schläfst.",
+    "t0": 0.234,
+    "t1": 1.234
+   },
+   {
+    "w": "Der",
+    "t0": 1.328,
+    "t1": 1.611
+   },
+   {
+    "w": "Stream",
+    "t0": 1.687,
+    "t1": 2.14
+   },
+   {
+    "w": "läuft",
+    "t0": 2.19,
+    "t1": 2.517
+   },
+   {
+    "w": "weiter.",
+    "t0": 2.571,
+    "t1": 2.97
+   }
+  ],
+  "span": [
+   0.16,
+   2.97
+  ]
+ },
+ "tg": {
+  "role": "host",
+  "scene": "logo",
+  "ro": "Sales Stream. Jede erste Nachricht, für genau eine Person geschrieben.",
+  "fit": "exact",
+  "end": 5.03,
+  "first": 0.4,
+  "words": [
+   {
+    "w": "Sales",
+    "t0": 0.02,
+    "t1": 0.102
+   },
+   {
+    "w": "Stream.",
+    "t0": 0.196,
+    "t1": 1.129
+   },
+   {
+    "w": "Jede",
+    "t0": 1.314,
+    "t1": 1.663
+   },
+   {
+    "w": "erste",
+    "t0": 1.745,
+    "t1": 2.155
+   },
+   {
+    "w": "Nachricht,",
+    "t0": 2.221,
+    "t1": 2.895
+   },
+   {
+    "w": "für",
+    "t0": 2.936,
+    "t1": 3.059
+   },
+   {
+    "w": "genau",
+    "t0": 3.128,
+    "t1": 3.47
+   },
+   {
+    "w": "eine",
+    "t0": 3.552,
+    "t1": 3.88
+   },
+   {
+    "w": "Person",
+    "t0": 3.962,
+    "t1": 4.455
+   },
+   {
+    "w": "geschrieben.",
+    "t0": 4.496,
+    "t1": 5.03
+   }
+  ],
+  "span": [
+   0.02,
+   5.03
+  ]
+ },
+ "ct": {
+  "role": "host",
+  "scene": "cta",
+  "ro": "Jetzt starten auf marketing-automation.online.",
+  "fit": "prop 6/4",
+  "end": 4.47,
+  "first": 0,
+  "words": [
+   {
+    "w": "Jetzt",
+    "t0": 0.06,
+    "t1": 0.484
+   },
+   {
+    "w": "starten",
+    "t0": 0.569,
+    "t1": 1.502
+   },
+   {
+    "w": "auf",
+    "t0": 1.994,
+    "t1": 4.131
+   },
+   {
+    "w": "marketing-automation.online.",
+    "t0": 4.182,
+    "t1": 4.47
+   }
+  ],
+  "span": [
+   0.06,
+   4.47
+  ]
+ }
+}

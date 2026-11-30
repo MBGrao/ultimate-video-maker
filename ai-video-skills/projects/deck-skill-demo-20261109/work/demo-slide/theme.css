@@ -1,0 +1,8 @@
+/* theme.css — deck tokens (edit freely) */
+:root {
+  --primary: #4f46e5; --primary-text: #4f46e5; --accent: #ffb020;
+  --ink: #0f172a; --paper: #ffffff; --muted: #5b6577; --line: #e4e4f0; --surface: #f4f4fb;
+  --dark: #0d0b2b; --dark-ink: #f8fafc; --dark-muted: #aeb0d6; --dark-surface: #1b1847;
+  --c1: #4f46e5; --c2: #ffb020; --c3: #10b981; --c4: #ec4899; --c5: #06b6d4; --c6: #64748b;
+  --font-head: 'Plus Jakarta Sans'; --font-body: 'Inter';
+}
